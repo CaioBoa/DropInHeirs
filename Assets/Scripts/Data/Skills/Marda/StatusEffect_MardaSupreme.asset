@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99c4f8a97320df64c937247e5172f1bc, type: 3}
+  m_Name: StatusEffect_MardaSupreme
+  m_EditorClassIdentifier: 
+  Status: {fileID: 11400000, guid: 759d4f2f5dae3844da3941cfd209388e, type: 2}
+  DurationTurns: 0
+  Stacks: 0
+  power: 40

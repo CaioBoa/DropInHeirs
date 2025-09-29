@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23e89ae2059d3814883f1f95b9222e88, type: 3}
+  m_Name: BaseSkill_Marda
+  m_EditorClassIdentifier: 
+  DisplayName: MyGuitarGentlyWeeps
+  Description: 
+  Icon: {fileID: -526695083, guid: e7deb01b38baf0642bde6aa5b1c32a67, type: 3}
+  CooldownTurns: 0
+  Effects: []
+  TargetingModes: 

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e59fb53b108e485419997946b7fbfc08, type: 3}
+  m_Name: DamageEffect_GulinBase
+  m_EditorClassIdentifier: 
+  Multipliers:
+  - Stat: 2
+    value: 60
+    Type: 0
+  - Stat: 0
+    value: 5
+    Type: 1
+  AditionalStats: []
+  SkillCritModifier: 0
+  TrueDamage: 0
+  FlatDamage: 0

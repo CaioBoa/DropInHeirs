@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 786581ae84dce4c4db2bef0556e8e1d4, type: 3}
+  m_Name: UnitInformation_CanSa
+  m_EditorClassIdentifier: 
+  UnitTypeKey: CanSa
+  DisplayName: Can Sa
+  IconSprite: {fileID: 21300000, guid: e11868b879854e44b876fe96220d7a3a, type: 3}
+  BaseValues:
+  - Type: 2
+    Value: 2000
+  - Type: 3
+    Value: 1300
+  - Type: 4
+    Value: 110
+  - Type: 0
+    Value: 9000
+  - Type: 5
+    Value: 40
+  RangeOverrides: []
+  BaseSkill: {fileID: 11400000, guid: d84bc1dd09835b447a0fee2e3559ba4e, type: 2}
+  SupremeSkill: {fileID: 11400000, guid: 5a2417050af09874db6d89cfef970b85, type: 2}
+  PassiveSkill: {fileID: 11400000, guid: 0e106081ed6ca134b9281e1e78edbf98, type: 2}

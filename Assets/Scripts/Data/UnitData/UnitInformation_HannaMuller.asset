@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 786581ae84dce4c4db2bef0556e8e1d4, type: 3}
+  m_Name: UnitInformation_HannaMuller
+  m_EditorClassIdentifier: 
+  UnitTypeKey: HannaMuller
+  DisplayName: Hanna Muller
+  IconSprite: {fileID: 21300000, guid: 2efc939b37415684f9cace5718fa6771, type: 3}
+  BaseValues:
+  - Type: 2
+    Value: 1800
+  - Type: 3
+    Value: 1400
+  - Type: 4
+    Value: 130
+  - Type: 0
+    Value: 9000
+  - Type: 5
+    Value: 80
+  RangeOverrides: []
+  BaseSkill: {fileID: 11400000, guid: 68d79887651a4134e8e82e4c7749141c, type: 2}
+  SupremeSkill: {fileID: 11400000, guid: 0233e252e6ed3144bb935028c6d300ed, type: 2}
+  PassiveSkill: {fileID: 11400000, guid: 47fcb5edcee6fed40ace90091c67682f, type: 2}
